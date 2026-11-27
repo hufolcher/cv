@@ -1,10 +1,42 @@
 {
   "job_title": "Software Engineer",
-  "intro": "Mines Saint-Étienne graduate, software engineer since 2021: critical embedded defence systems at Safran, then backend-focused fullstack at Cureety.",
+  "intro": "Mines Saint-Étienne graduate, software engineer since 2021: critical embedded defence systems at Safran, backend-focused fullstack at Cureety, then data, product and infrastructure at Kleep.",
   "experiences": {
     "title": "professional experience",
     "common": {
       "skill_title": "Stack"
+    },
+    "kleep": {
+      "roles": [
+        "Founding Software Engineer"
+      ],
+      "label": "Kleep",
+      "location": "Paris",
+      "contract_type": "Full-time",
+      "work_mode": "Hybrid",
+      "date": "September 2026 - present",
+      "projects": {
+        "platform": {
+          "label": "Retail data integration, product and infrastructure",
+          "description": "AI commerce layer for fashion brands (size recommendation, virtual try-on, search). Backend-focused fullstack.",
+          "tasks": [
+            "Retailer data pipeline (catalogue, orders, returns, stock) driven by a declarative, versioned configuration language.",
+            "Brand onboarding alongside customer success: data reviews with brands and their agencies, data analyses.",
+            "Brought onto the new Rust stock service for my Rust background.",
+            "Infrastructure: AWS to GCP migration, gated deploys, security and GDPR audit."
+          ],
+          "stack": [
+            "Python/FastAPI",
+            "Rust/Axum",
+            "TypeScript/Express/Prisma",
+            "React",
+            "PostgreSQL",
+            "ClickHouse",
+            "GCP (BigQuery, Cloud Run)",
+            "Vercel"
+          ]
+        }
+      }
     },
     "cureety": {
       "roles": [
@@ -241,7 +273,12 @@
       "NodeJS",
       "Flutter",
       "React",
-      "Claude Code"
+      "Claude Code",
+      "FastAPI",
+      "Prisma",
+      "ClickHouse",
+      "BigQuery",
+      "Vercel"
     ]
   },
   "languages": {

@@ -1,10 +1,42 @@
 {
   "job_title": "Ingénieur Développement Logiciel",
-  "intro": "Diplômé des Mines de Saint-Étienne, ingénieur logiciel depuis 2021 : systèmes embarqués critiques de défense chez Safran, puis fullstack orienté backend chez Cureety.",
+  "intro": "Diplômé des Mines de Saint-Étienne, ingénieur logiciel depuis 2021 : systèmes embarqués critiques de défense chez Safran, fullstack orienté backend chez Cureety, puis data, produit et infrastructure chez Kleep.",
   "experiences": {
     "title": "expériences professionnelles",
     "common": {
       "skill_title": "Compétences"
+    },
+    "kleep": {
+      "roles": [
+        "Founding software engineer"
+      ],
+      "label": "Kleep",
+      "location": "Paris",
+      "contract_type": "CDI",
+      "work_mode": "Hybride",
+      "date": "Septembre 2026 - aujourd'hui",
+      "projects": {
+        "platform": {
+          "label": "Intégration des données retail, produit et infrastructure",
+          "description": "Couche d'IA commerce pour la mode (recommandation de taille, essayage virtuel, recherche). Fullstack orienté backend.",
+          "tasks": [
+            "Pipeline de données des marques (catalogue, commandes, retours, stock) piloté par une configuration déclarative versionnée.",
+            "Intégration des marques avec le customer success : revue des données avec les marques et leurs agences, analyses de données.",
+            "Appelé sur le nouveau service de stock en Rust pour mon expérience Rust.",
+            "Infrastructure : migration d'AWS vers GCP, déploiements conditionnés, audit sécurité et RGPD."
+          ],
+          "stack": [
+            "Python/FastAPI",
+            "Rust/Axum",
+            "TypeScript/Express/Prisma",
+            "React",
+            "PostgreSQL",
+            "ClickHouse",
+            "GCP/BigQuery",
+            "Vercel"
+          ]
+        }
+      }
     },
     "cureety": {
       "roles": [
@@ -242,7 +274,12 @@
       "NodeJS",
       "Flutter",
       "React",
-      "Claude Code"
+      "Claude Code",
+      "FastAPI",
+      "Prisma",
+      "ClickHouse",
+      "BigQuery",
+      "Vercel"
     ]
   },
   "languages": {
