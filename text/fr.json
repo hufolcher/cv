@@ -53,10 +53,8 @@
           "description": "Suivi quotidien des patients par questionnaires adaptés à leur traitement. De 10 000 à 50 000 patients suivis sur la période, au sein d'une équipe de 15 développeurs fullstack.",
           "tasks": [
             "Lead de la réécriture complète du backend Node en Rust, choix porté par mon expérience de l'embarqué : d'un service saturé, redémarré toutes les 30 minutes, à un backend stable pendant que la charge était multipliée par cinq.",
-            "Optimisation de la base PostgreSQL : schéma, requêtes, migrations.",
-            "Tests end-to-end des services Rust, services externes simulés.",
+            "Optimisation PostgreSQL (schéma, requêtes, migrations) et tests end-to-end des services Rust.",
             "Déploiement et exploitation des services conteneurisés sur AWS, intégration continue Jenkins.",
-            "Maintenance des backends LoopbackJS existants.",
             "Migration progressive des interfaces React/NextJS vers Flutter (Android, iOS, web) et nouvelles fonctionnalités."
           ],
           "stack": [
@@ -96,23 +94,20 @@
             {
               "label": "Conception du nouveau système",
               "items": [
-                "Architecture : logique métier, boucles d'asservissement.",
                 "Logiciel embarqué C/Linux : ordonnancement, pilotage des FPGA et cartes dédiées, UART, TCP/IP sur SSL, PostgreSQL.",
                 "Cycle en V, code C conforme MISRA C, analyse statique SonarQube.",
                 "IHM métier Python/Qt (TCP/IP sur SSL, PostgreSQL), écrans et procédures conçus avec le client final.",
                 "Conception et code conformes aux exigences de cybersécurité de Naval Group.",
                 "Simulateur complet du système (Python/Qt) pour l'automatisation des tests et la formation des opérateurs.",
-                "Responsable logiciel : rédaction de la documentation technique et défense des choix de conception en revue devant les experts Naval Group.",
-                "Documentation et rapports techniques générés automatiquement (Typst)."
+                "Responsable logiciel : documentation technique et défense des choix de conception en revue devant les experts Naval Group."
               ],
               "team": "équipe de 6 : 2 logiciel, 2 hardware, 1 physicien, 1 IVVQ"
             },
             {
               "label": "Maintenance du système historique, resté des années sans intervention",
               "items": [
-                "Reprise d'un calculateur C/Linux sans documentation ni expertise restante : état des lieux du code et compréhension du fonctionnement par rétro-ingénierie.",
-                "Correction de défauts logiciels du calculateur.",
-                "Moteur de simulation de l'environnement électronique et FPGA (Python/Qt, UART) pour tester et valider chaque version logicielle sans le matériel cible."
+                "Reprise d'un calculateur C/Linux sans documentation ni expertise restante : audit du code et rétro-ingénierie.",
+                "Moteur de simulation de l'environnement électronique et FPGA (Python/Qt, UART) pour valider chaque version logicielle sans le matériel cible."
               ],
               "team": "en binôme avec un ingénieur hardware"
             }
@@ -132,7 +127,6 @@
           "description": "Centrale inertielle couplée à un récepteur GNSS détectant les signaux malveillants : du prototype au produit catalogue Safran Electronics & Defense. En binôme avec un ingénieur hardware.",
           "tasks": [
             "Backend Python : acquisition et pilotage de la centrale inertielle, protection contre les signaux malveillants, API web.",
-            "POC en quelques semaines, puis amélioration continue et démonstrations terrain.",
             "Industrialisation : packaging et OS Linux sur mesure (Buildroot)."
           ],
           "stack": [
@@ -147,8 +141,7 @@
           "description": "Prototype de leurrage de drones par émission de signaux GNSS modifiés. Projet mené seul.",
           "tasks": [
             "Adaptation d'un simulateur civil à un usage de défense critique (C++17, Qt, chiffrement).",
-            "Backend C++ de supervision et de pilotage du système complet (simulateur, matériel), exposé en API.",
-            "Intégration à d'autres systèmes et démonstrations client."
+            "Backend C++ de supervision et de pilotage du système complet (simulateur, matériel), exposé en API."
           ],
           "stack": [
             "C++17",
@@ -162,8 +155,7 @@
           "description": "Carte open source co-développée avec Meta pour les datacenters : FPGA, GNSS u-blox, horloge atomique MRO50. Équipe de 2 ingénieurs logiciel et 1 physicien, avec l'équipe de Meta.",
           "tasks": [
             "Asservissement de l'horloge sur GNSS en C, développement et support open source (github.com/Orolia2s/oscillatord).",
-            "Contribution au driver Linux open source, intégré depuis au noyau (github.com/Time-Appliances-Project/Time-Card).",
-            "Banc de programmation (FTDI, FPGA, EEPROM) et de test, avec IHM opérateur pour la production chez l'EMS AsteelFlash."
+            "Contribution au driver Linux open source, intégré depuis au noyau (github.com/Time-Appliances-Project/Time-Card)."
           ],
           "stack": [
             "C",
